@@ -1,6 +1,6 @@
 import React from 'react';
 
-const skills: string[] = ['Python', 'C/C++', 'Rust', 'Go', 'Linux'];
+const skills: string[] = ['Python', 'C/C++', 'Rust', 'Linux', 'Docker'];
 
 const ProfileSkills: React.FC = () => {
   return (

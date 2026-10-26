@@ -7,7 +7,7 @@ const ProfileIntroduction: React.FC = () => {
         <h2>About Me</h2>
         <p>
           I graduated from the <strong>University at Buffalo</strong> with a B.S. in Computer
-          Science &amp; Engineering, and now work as a software engineer at{' '}
+          Science &amp; Engineering, and now work as a Computer Systems Engineer at{' '}
           <a href="https://www.lncompute.com/" target="_blank" rel="noopener noreferrer">
             LN Compute
           </a>
